@@ -1,0 +1,19 @@
+{
+  "name": "ielts-agent",
+  "version": "2.3.0",
+  "description": "港珠澳雅思留学获客 Agent - 多Agent协作系统，基于DeepSeek模型实现流量嗅探、选校匹配与自动获客",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "dashboard": "node src/index.js --dashboard"
+  },
+  "keywords": ["agent", "ielts", "study-abroad", "deepseek", "multi-agent"],
+  "author": "LEI87-cELL",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "node-fetch": "^2.7.0"
+  }
+}
